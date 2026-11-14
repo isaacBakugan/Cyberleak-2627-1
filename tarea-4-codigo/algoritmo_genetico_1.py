@@ -3,30 +3,12 @@
 
 """Genetic algorithm that finds the maximum of a function loaded from a separate .py file.
 
-Function file contract: BOUNDS = (low, high), VARIABLE_COUNT = n and fitness(*variables),
-where a higher fitness is better. The same code works for 1 variable (function a),
-2 variables (function b) or any other count.
+Each member is a list of real numbers, one per variable. Each generation keeps the 2 best
+(elitism); the rest are children: tournament, BLX crossover and Gaussian mutation whose
+largest standard deviation is the mutation variability.
 
-Representation: each member is a list of real-valued genes, one per variable, always
-kept inside BOUNDS.
-
-One generation:
-  1. The 2 best members that are not near-duplicates of each other pass unchanged to the
-     next generation (elitism).
-  2. The rest are children: two parents chosen by tournament (3 random members, the best
-     wins), blend crossover (BLX-0.5) and Gaussian mutation. Each gene mutates with
-     probability MUTATION_RATE by adding N(0, mutation_variability * s), where s is a
-     random scale between 10^-FINE_STEP_DECADES and 1 (log-uniform). So the variability is
-     the largest standard deviation of the mutation, in the same units as the variables:
-     a high variability explores the whole interval, a low one searches close to the
-     parents, and the small scales let both refine the optimum precisely.
-
-Difference threshold: the minimum distance (Euclidean, in variable space) between two
-members of the next generation. A child closer than the threshold to a member is a
-near-duplicate: if it is better, it replaces that member (so the optimum can still be
-refined); if not, it is mutated again (up to MAX_RETRIES times). This keeps diversity and
-prevents the population from collapsing into copies of one point too early. The algorithm
-always runs the requested number of generations.
+Difference threshold: minimum distance between two members. A closer child replaces that
+member if it is better; otherwise it is mutated again.
 """
 import importlib.util
 import json
