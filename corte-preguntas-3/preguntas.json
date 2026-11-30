@@ -172,40 +172,40 @@
       "id": "thu7-tf-3",
       "reading": "thursday-week-7",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del jueves de la semana 7",
+      "statement": "En la computación evolutiva interactiva, un ser humano emite un juicio sobre la calidad de las soluciones propuestas, lo que suele ser lento en comparación con los algoritmos que calculan una medida cuantitativa.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "Putting a human in the loop of assessing the merits of alternative solutions is typically slow relative to evolutionary algorithms that can compute a quantitative measure of a solution's quality."
     },
     {
       "id": "thu7-tf-4",
       "reading": "thursday-week-7",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del jueves de la semana 7",
+      "statement": "Los algoritmos evolutivos que dependen predominantemente del cruce o la recombinación nunca sufren de convergencia prematura.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 4,
+      "source_quote": "Evolutionary algorithms that rely predominantly on crossover or other recombination methods to generate offspring can sometimes suffer from what is termed premature convergence, which occurs when a population becomes homogeneous at a solution that is not the global optimum"
     },
     {
       "id": "thu7-tf-5",
       "reading": "thursday-week-7",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del jueves de la semana 7",
+      "statement": "En la selección tipo 'coma' (μ, λ), tanto los padres como los hijos compiten entre sí para ser seleccionados como progenitores de la siguiente generación.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 6,
+      "source_quote": "in \"plus\" selection, all parents and offspring compete to be parents for the next generation, whereas in \"comma\" selection, the parents die each generation and a surplus of offspring must be created."
     },
     {
       "id": "thu7-mc-1",
@@ -241,141 +241,141 @@
       "id": "thu7-mc-3",
       "reading": "thursday-week-7",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del jueves de la semana 7",
+      "statement": "¿Cómo se calcula el número total de recorridos posibles en el problema del agente viajero (TSP) con n ciudades?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "(n - 1)! / 2",
+        "n! / 2",
+        "2^(n - 1)",
+        "(n + 1)! / 2"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "(n - 1)! / 2",
+      "difficulty_level": 3,
+      "source_quote": "More precisely, for n cities, the total number of possible solutions is (n - 1)!/2."
     },
     {
       "id": "thu7-mc-4",
       "reading": "thursday-week-7",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del jueves de la semana 7",
+      "statement": "¿Por qué el operador de recombinación PMX por sí solo se estanca en el problema del agente viajero de 100 ciudades?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Porque genera rutas inválidas al duplicar ciudades.",
+        "Porque requiere calcular el gradiente de cada recorrido.",
+        "Porque la selección elimina la variación en la población y PMX solo puede recombinar soluciones existentes.",
+        "Porque invierte el orden de todas las ciudades en cada generación."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Porque la selección elimina la variación en la población y PMX solo puede recombinar soluciones existentes.",
+      "difficulty_level": 6,
+      "source_quote": "It does this because selection has eliminated the variation in the population and the PMX operator cannot generate anything new. It can only recombine existing solutions."
     },
     {
       "id": "thu7-mc-5",
       "reading": "thursday-week-7",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del jueves de la semana 7",
+      "statement": "Según la regla del 1/5 de Rechenberg, ¿qué ajuste se debe hacer al tamaño del paso (σ) si la tasa de éxito de las mutaciones es menor a 0.2?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Dividir el tamaño del paso entre 0.85 para ampliarlo.",
+        "Mantener el tamaño del paso constante durante 10 generaciones.",
+        "Reiniciar la población con una distribución uniforme.",
+        "Multiplicar el tamaño del paso por 0.85 para hacerlo más pequeño."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Multiplicar el tamaño del paso por 0.85 para hacerlo más pequeño.",
+      "difficulty_level": 8,
+      "source_quote": "If the success rate is less than 0.2, multiply the step size (σ) by 0.85."
     },
     {
       "id": "tue8-tf-1",
       "reading": "tuesday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del martes de la semana 8",
+      "statement": "La máxima de parsimonia o navaja de Occam sostiene que un modelo matemático debe ser lo más simple posible, pero no más simple de lo necesario para hacer predicciones útiles.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
       "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "source_quote": "This maxim, as paraphrased by Albert Einstein, says to keep models as simple as possible and no simpler."
     },
     {
       "id": "tue8-tf-2",
       "reading": "tuesday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del martes de la semana 8",
+      "statement": "En el Criterio de Información de Akaike (AIC), el mejor modelo es aquel que maximiza el puntaje AIC obtenido.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 3,
+      "source_quote": "The \"best\" model minimizes the AIC."
     },
     {
       "id": "tue8-tf-3",
       "reading": "tuesday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del martes de la semana 8",
+      "statement": "El aprendizaje no supervisado suele asociarse con tareas de agrupamiento (clustering), mientras que el aprendizaje supervisado corresponde a la clasificación con etiquetas.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "As described elsewhere in this book, clustering and classification are sometimes described as unsupervised and supervised learning, respectively."
     },
     {
       "id": "tue8-tf-4",
       "reading": "tuesday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del martes de la semana 8",
+      "statement": "En el dilema del prisionero iterado, la estrategia 'tit-for-tat' comienza desertando en el primer movimiento y luego imita la jugada anterior del oponente.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 5,
+      "source_quote": "tit-for-tat, which cooperates on the first move and then mirrors whatever the other player does after that."
     },
     {
       "id": "tue8-tf-5",
       "reading": "tuesday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del martes de la semana 8",
+      "statement": "El programa de damas Blondie24 logró ubicarse entre los 500 mejores de 120,000 jugadores evolucionando redes neuronales sin utilizar bases de datos de finales ni conocimiento experto humano.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 7,
+      "source_quote": "the evolutionary program created a neural network, called Blondie24, that was evaluated as being in the top 500 of 120,000 checkers players on www.zone.com."
     },
     {
       "id": "tue8-mc-1",
       "reading": "tuesday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del martes de la semana 8",
+      "statement": "¿Qué diferencia a un modelo ARMAX de un modelo ARMA tradicional según el capítulo 12?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Que el modelo ARMAX incorpora entradas de control externas u[t].",
+        "Que el modelo ARMAX elimina los términos de ruido aleatorio.",
+        "Que el modelo ARMAX solo puede optimizarse mediante retropropagación.",
+        "Que el modelo ARMAX no utiliza valores pasados de la variable observada."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Que el modelo ARMAX incorpora entradas de control externas u[t].",
+      "difficulty_level": 4,
+      "source_quote": "where B(q) is a polynomial in the shift operation q^-1 and u[t] is the control input. This is then called an ARMAX model (ARMA + eXternal inputs)."
     },
     {
       "id": "tue8-mc-2",
       "reading": "tuesday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del martes de la semana 8",
+      "statement": "En el estudio de detección de cáncer de mama con mamografías descrito por Fogel et al. (1998), ¿qué método de validación se empleó?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "División fija del 80 % para entrenamiento y 20 % para prueba.",
+        "Validación cruzada dejando uno fuera (leave-one-out cross-validation).",
+        "Validación cruzada de 10 pliegues estratificados.",
+        "Evaluación exclusiva sobre el conjunto de entrenamiento sin datos retenidos."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Validación cruzada dejando uno fuera (leave-one-out cross-validation).",
+      "difficulty_level": 7,
+      "source_quote": "Rather than use a typical train-test-validate approach, leave-one-out cross-validation was employed."
     },
     {
       "id": "tue8-mc-3",
