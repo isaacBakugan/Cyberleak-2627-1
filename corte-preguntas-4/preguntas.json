@@ -198,184 +198,184 @@
       "id": "thu9-tf-5",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del jueves de la semana 9",
+      "statement": "En el análisis táctico de videojuegos, una matriz de convolución separable de tamaño k x k permite reducir el costo computacional por casilla de O(k^2) a O(k) mediante dos pasadas unidimensionales.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 6,
+      "source_quote": "If the matrix is separable, the two-pass approach is significantly faster: O(k) operations per cell rather than O(k^2)."
     },
     {
       "id": "thu9-mc-1",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del jueves de la semana 9",
+      "statement": "¿Cómo modifica el pathfinding táctico (tactical pathfinding) la búsqueda de caminos convencional para evitar zonas peligrosas?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Modificando los pesos de las aristas del grafo para penalizar las casillas con alta influencia enemiga.",
+        "Eliminando permanentemente del grafo los nodos donde la influencia enemiga supere un umbral.",
+        "Invirtiendo la dirección de las aristas en las regiones controladas por el adversario.",
+        "Ejecutando el algoritmo Dijkstra exclusivamente en reversa desde el nodo destino."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Modificando los pesos de las aristas del grafo para penalizar las casillas con alta influencia enemiga.",
+      "difficulty_level": 4,
+      "source_quote": "Tactical pathfinding modifies the edge weights of the graph to account for the tactical situation."
     },
     {
       "id": "thu9-mc-2",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del jueves de la semana 9",
+      "statement": "En el contexto del análisis táctico espacial, ¿qué define formalmente a un punto de estrangulamiento (choke point)?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Una zona abierta de máxima visibilidad donde convergen múltiples patrullas enemigas.",
+        "Una ubicación en el mapa que restringe el movimiento forzando a los personajes a pasar por un paso estrecho.",
+        "Un nodo de recarga de recursos donde las unidades no pueden ser atacadas por proyectiles.",
+        "El punto medio geométrico exacto entre las bases principales de los dos bandos enfrentados."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Una ubicación en el mapa que restringe el movimiento forzando a los personajes a pasar por un paso estrecho.",
+      "difficulty_level": 2,
+      "source_quote": "A choke point is a location on the map that constrains movement, forcing characters through a narrow gap."
     },
     {
       "id": "thu9-mc-3",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del jueves de la semana 9",
+      "statement": "¿Cuál es la principal limitación de calcular la línea de visión (line of sight) mediante lanzamiento de rayos (ray casting) entre todas las casillas del mapa?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Produce errores de coma flotante acumulativos que corrompen la geometría tridimensional del nivel.",
+        "Solo funciona en mapas estrictamente continuos y no admite representaciones discretas en cuadrícula.",
+        "Resulta prohibitivamente costoso en tiempo de cómputo para cualquier mapa excepto los más pequeños.",
+        "Requiere que las unidades permanezcan en reposo absoluto durante la ejecución del algoritmo."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Resulta prohibitivamente costoso en tiempo de cómputo para cualquier mapa excepto los más pequeños.",
+      "difficulty_level": 7,
+      "source_quote": "Ray casting from every cell to every other cell is prohibitively expensive for all but the smallest maps."
     },
     {
       "id": "thu9-mc-4",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del jueves de la semana 9",
+      "statement": "¿Qué función cumple la tasa de decaimiento (decay rate) al actualizar un mapa de influencia con propagación continua?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Restablece inmediatamente a cero todas las casillas del mapa al concluir cada fotograma.",
+        "Determina la velocidad angular con la que rotan los vectores de orientación de los agentes.",
+        "Aumenta la armadura de las unidades amigas conforme se desplazan hacia territorio neutral.",
+        "Determina la rapidez con la que disminuye la influencia conforme se incrementa la distancia desde la fuente."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Determina la rapidez con la que disminuye la influencia conforme se incrementa la distancia desde la fuente.",
+      "difficulty_level": 3,
+      "source_quote": "The decay determines how quickly the influence drops off as distance from the source increases."
     },
     {
       "id": "thu9-mc-5",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del jueves de la semana 9",
+      "statement": "En el análisis de cobertura táctica sobre un mapa de visibilidad, ¿cómo se identifica comúnmente una posición defensiva favorable?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Buscando puntos de baja visibilidad que sean adyacentes a ubicaciones con alta visibilidad.",
+        "Identificando celdas cuyo valor de elevación coincida exactamente con la mediana del terreno global.",
+        "Calculando el centroide euclidiano de todas las unidades aliadas caídas en combate.",
+        "Asignando cobertura únicamente a las casillas que posean un valor de influencia exactamente igual a cero."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Buscando puntos de baja visibilidad que sean adyacentes a ubicaciones con alta visibilidad.",
+      "difficulty_level": 8,
+      "source_quote": "To detect cover, we can look for low points in the visibility map that are adjacent to high points."
     },
     {
       "id": "tue10-tf-1",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del martes de la semana 10",
+      "statement": "En el Juego de la Vida de Conway, una celda viva con exactamente cuatro vecinos vivos sobrevive a la siguiente generación gracias a la cooperación celular.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
+      "correct_option": "Falso",
       "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "source_quote": "Every counter with four or more neighbors dies (is removed) from overpopulation."
     },
     {
       "id": "tue10-tf-2",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del martes de la semana 10",
+      "statement": "De acuerdo con las reglas de Conway, una celda vacía o muerta pasa a estar viva en la siguiente generación si tiene exactamente tres vecinos vivos adyacentes.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "Each empty cell that is adjacent to exactly three neighbors is a birth cell."
     },
     {
       "id": "tue10-tf-3",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del martes de la semana 10",
+      "statement": "Las configuraciones del Juego de la Vida que permanecen completamente estáticas e invariables de una generación a la siguiente se denominan osciladores.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 3,
+      "source_quote": "Patterns that do not change from generation to generation are called still lifes."
     },
     {
       "id": "tue10-tf-4",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del martes de la semana 10",
+      "statement": "Todas las transiciones de nacimiento y muerte en el Juego de la Vida ocurren de forma simultánea en cada paso discreto de tiempo.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 5,
+      "source_quote": "Births and deaths occur simultaneously; a newly born counter cannot contribute to the death or birth of other counters in that same move."
     },
     {
       "id": "tue10-tf-5",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del martes de la semana 10",
+      "statement": "En el artículo de Gardner de 1970, Conway demostró formalmente que ninguna configuración finita en el Juego de la Vida podía crecer sin límite.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 8,
+      "source_quote": "Conway conjectured that no pattern can grow without limit. Put another way, any configuration with a finite number of counters must eventually fade away"
     },
     {
       "id": "tue10-mc-1",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del martes de la semana 10",
+      "statement": "¿Cuál es el patrón móvil más pequeño conocido en el Juego de la Vida que se traslada periódicamente a través de la cuadrícula?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "El bloque (block)",
+        "El parpadeador (blinker)",
+        "El planeador (glider)",
+        "La colmena (beehive)"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "El planeador (glider)",
+      "difficulty_level": 4,
+      "source_quote": "The glider is the smallest known pattern that travels across the board."
     },
     {
       "id": "tue10-mc-2",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del martes de la semana 10",
+      "statement": "¿Cuál fue el premio en efectivo que John Conway ofreció a la primera persona que demostrara si un patrón finito podía o no crecer indefinidamente?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "1.000 dólares",
+        "500 dólares",
+        "100 dólares",
+        "50 dólares"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "50 dólares",
+      "difficulty_level": 7,
+      "source_quote": "Conway offers a prize of  to the first person who can prove or disprove this conjecture before the end of 1970."
     },
     {
       "id": "tue10-mc-3",
