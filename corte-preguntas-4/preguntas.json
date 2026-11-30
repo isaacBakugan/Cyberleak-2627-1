@@ -1,198 +1,198 @@
 {
-  "team": "",
+  "team": "Cyberleak",
   "assignment": "corte-preguntas-4",
   "questions": [
     {
       "id": "tue9-tf-1",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del martes de la semana 9",
+      "statement": "A diferencia de los lenguajes formales de programación, un modelo de lenguaje natural se define de manera más fructífera como una distribución de probabilidad sobre oraciones en lugar de un conjunto definitivo.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
       "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "source_quote": "Therefore, it is more fruitful to define a natural language model as a probability distribution over sentences rather than a definitive set."
     },
     {
       "id": "tue9-tf-2",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del martes de la semana 9",
+      "statement": "El modelo de bolsa de palabras (bag of words) conserva explícitamente el orden en que aparecen las palabras dentro de un mensaje.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 2,
+      "source_quote": "The notion of order of the words is lost; a unigram model gives the same probability to any permutation of a text."
     },
     {
       "id": "tue9-tf-3",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del martes de la semana 9",
+      "statement": "El suavizado (smoothing) en modelos de n-gramas ajusta las probabilidades para asignar una probabilidad pequeña distinta de cero a las secuencias que no aparecieron en el corpus de entrenamiento.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 4,
+      "source_quote": "Thus, we will adjust our language model so that sequences that have a count of zero in the training corpus will be assigned a small nonzero probability"
     },
     {
       "id": "tue9-tf-4",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del martes de la semana 9",
+      "statement": "Debido a sus suposiciones de independencia, los modelos ocultos de Markov (HMM) pueden utilizar características superpuestas de la secuencia observada, mientras que los campos aleatorios condicionales (CRF) no.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 6,
+      "source_quote": "Because of the independence assumption, HMMs cannot use overlapping features; CRFs can."
     },
     {
       "id": "tue9-tf-5",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del martes de la semana 9",
+      "statement": "A diferencia de PageRank, el algoritmo HITS es una medida dependiente de la consulta que califica las páginas en relación con una búsqueda específica y debe recalcularse para cada consulta.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 8,
+      "source_quote": "First, it is a query-dependent measure: it rates pages with respect to a query. That means that it must be computed anew for each query"
     },
     {
       "id": "tue9-mc-1",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del martes de la semana 9",
+      "statement": "En la tarea de clasificación de texto enfocada en detección de correo no deseado, ¿qué significa el término 'ham'?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Un mensaje publicitario enviado de forma masiva sin consentimiento.",
+        "Un mensaje legítimo que no corresponde a correo no deseado (not-spam).",
+        "Un correo electrónico que contiene únicamente imágenes y enlaces externos.",
+        "Un filtro bayesiano entrenado exclusivamente con bigramas de caracteres."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Un mensaje legítimo que no corresponde a correo no deseado (not-spam).",
+      "difficulty_level": 2,
+      "source_quote": "Since \"not-spam\" is awkward, researchers have coined the term ham for not-spam."
     },
     {
       "id": "tue9-mc-2",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del martes de la semana 9",
+      "statement": "¿Cómo manejan los modelos de n-gramas de palabras la aparición de palabras desconocidas que no estaban en el corpus de entrenamiento (out of vocabulary)?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Añadiendo un símbolo especial al vocabulario, como <UNK>, para representar las palabras desconocidas.",
+        "Eliminando por completo cualquier oración del conjunto de prueba que contenga una palabra nueva.",
+        "Asignando probabilidad cero a toda la secuencia cada vez que surge un término inédito.",
+        "Reemplazando cada palabra desconocida por la palabra más frecuente de todo el corpus."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Añadiendo un símbolo especial al vocabulario, como <UNK>, para representar las palabras desconocidas.",
+      "difficulty_level": 4,
+      "source_quote": "This can be done by adding just one new word to the vocabulary: <UNK>, standing for the unknown word."
     },
     {
       "id": "tue9-mc-3",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del martes de la semana 9",
+      "statement": "¿Cuáles son los tres factores que determinan el peso de un término de consulta en la función de puntuación BM25?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "El número de enlaces entrantes, el factor de amortiguamiento y la longitud del encabezado.",
+        "La perplejidad del modelo, el tamaño del vocabulario y el suavizado de Laplace.",
+        "La frecuencia del término en el documento (TF), la frecuencia inversa de documento (IDF) y la longitud del documento.",
+        "La distancia de edición entre palabras, el orden sintáctico y la categoría gramatical."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "La frecuencia del término en el documento (TF), la frecuencia inversa de documento (IDF) y la longitud del documento.",
+      "difficulty_level": 5,
+      "source_quote": "Three factors affect the weight of a query term: First, the frequency with which a query term appears in a document (also known as TF for term frequency)."
     },
     {
       "id": "tue9-mc-4",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del martes de la semana 9",
+      "statement": "En la interpretación del modelo de navegante aleatorio (random surfer model) de PageRank, ¿qué representa la probabilidad 1 - d?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "La probabilidad de que el navegante siga el primer enlace saliente de la página actual.",
+        "La proporción de enlaces internos frente a enlaces externos dentro de un mismo dominio.",
+        "La probabilidad de que una página sea marcada como spam por el motor de búsqueda.",
+        "La probabilidad de que el navegante se aburra de la página actual y reinicie en una página aleatoria de la Web."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "La probabilidad de que el navegante se aburra de la página actual y reinicie en una página aleatoria de la Web.",
+      "difficulty_level": 7,
+      "source_quote": "With probability d (we'll assume d=0.85) the surfer clicks on one of the links on the page (choosing uniformly among them), and with probability 1-d she gets bored with the page and restarts on a random page anywhere on the Web."
     },
     {
       "id": "tue9-mc-5",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del martes de la semana 9",
+      "statement": "En el esquema de construcción automática de plantillas de Brin (1999), ¿cómo se definen el Prefijo (Prefix) y el Postfijo (Postfix) de una plantilla candidata a partir de las coincidencias?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "El Prefijo es el prefijo común más corto y el Postfijo es el sufijo común más corto.",
+        "El Prefijo es el sufijo común más largo de todos los prefijos y el Postfijo es el prefijo común más largo de todos los postfijos.",
+        "Ambos se representan mediante expresiones regulares arbitrarias de longitud ilimitada.",
+        "El Prefijo se toma únicamente de la primera coincidencia y el Postfijo se deja siempre vacío."
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "El Prefijo es el sufijo común más largo de todos los prefijos y el Postfijo es el prefijo común más largo de todos los postfijos.",
+      "difficulty_level": 9,
+      "source_quote": "For each such candidate, the template's Prefix is then defined as the longest common suffix of all the prefixes in the matches, and the Postfix is then defined as the longest common prefix of all the postfixes in the matches."
     },
     {
       "id": "thu9-tf-1",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del jueves de la semana 9",
+      "statement": "En un mapa de influencia, el bando con mayor influencia en una ubicación tiene el control sobre ella y el grado de control se calcula como la diferencia respecto a la influencia del segundo bando.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "The side with the greatest influence on a location can be considered to have control over it, and the degree of control is the difference between its winning influence value and the influence of the second placed side."
     },
     {
       "id": "thu9-tf-2",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del jueves de la semana 9",
+      "statement": "El enfoque de inundación de mapa (map flooding) calcula la influencia total de una ubicación sumando las contribuciones individuales de todas las unidades que alcanzan esa casilla.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 5,
+      "source_quote": "The last approach uses an even more dramatic simplifying assumption: the influence of each location is equal to the largest influence contributed by any unit."
     },
     {
       "id": "thu9-tf-3",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del jueves de la semana 9",
+      "statement": "En el aprendizaje en línea con mapas de bajas (frag-maps), es habitual reducir gradualmente todos los valores hacia cero para 'desaprender' información antigua y adaptar la IA al estilo del jugador.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 7,
+      "source_quote": "It is also common, in this case, to gradually move all the values in the map toward zero. This effectively \"unlearns\" the tactical information in the frag-map over time."
     },
     {
       "id": "thu9-tf-4",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del jueves de la semana 9",
+      "statement": "Todas las matrices de convolución empleadas en el análisis táctico, incluidos los filtros de enfoque (sharpening filters), son separables en un paso vertical y otro horizontal.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 9,
+      "source_quote": "It is not only Gaussian blurs that are separable, although most convolution matrices are not."
     },
     {
       "id": "thu9-tf-5",
