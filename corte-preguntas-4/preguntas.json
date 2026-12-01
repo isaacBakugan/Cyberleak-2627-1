@@ -381,186 +381,186 @@
       "id": "tue10-mc-3",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del martes de la semana 10",
+      "statement": "¿Cómo se distribuyen las celdas vecinas de cada celda en el tablero del juego «life»?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Cuatro ortogonales y cuatro diagonales",
+        "Cuatro ortogonales y ninguna diagonal",
+        "Dos horizontales y cuatro diagonales",
+        "Seis ortogonales y dos diagonales"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Cuatro ortogonales y cuatro diagonales",
+      "difficulty_level": 2,
+      "source_quote": "First note that each cell of the checkerboard (assumed to be an infinite plane) has eight neighboring cells, four adjacent orthogonally, four adjacent diagonally."
     },
     {
       "id": "tue10-mc-4",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del martes de la semana 10",
+      "statement": "Al jugar «life» sobre un tablero físico, ¿por qué se necesitan fichas de dos colores?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Para identificar a los dos jugadores que compiten por ocupar el tablero",
+        "Para distinguir las fichas recién nacidas de las vivas de la generación anterior",
+        "Para separar las figuras estables de las que oscilan de forma indefinida",
+        "Para señalar las celdas que ya no pueden volver a ocuparse en la partida"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Para distinguir las fichas recién nacidas de las vivas de la generación anterior",
+      "difficulty_level": 5,
+      "source_quote": "Because births and deaths occur simultaneously, newborn counters play no role in causing other deaths and births. It is essential, therefore, to be able to distinguish them from live counters of the previous generation"
     },
     {
       "id": "tue10-mc-5",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del martes de la semana 10",
+      "statement": "¿Por qué se dice que el «glider» se desplaza a un cuarto de la velocidad de la luz?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Porque recorre cuatro celdas en diagonal en cada jugada y luego invierte su orientación",
+        "Porque se mueve una celda en horizontal cada dos jugadas sin cambiar de orientación",
+        "Porque tras cuatro jugadas recupera su orientación y ha avanzado una celda en diagonal",
+        "Porque necesita cuatro fichas para avanzar una celda en cualquier dirección del tablero"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Porque tras cuatro jugadas recupera su orientación y ha avanzado una celda en diagonal",
+      "difficulty_level": 8,
+      "source_quote": "Since the glider replicates itself in the same orientation after four moves, and has traveled one cell diagonally, one says that it glides across the field at a fourth the speed of light."
     },
     {
       "id": "tue11-tf-1",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del martes de la semana 11",
+      "statement": "En los autómatas celulares presentados al inicio del capítulo, el nuevo color de una celda depende de su propio color y del de sus vecinas inmediatas en el paso anterior.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "At every step there is then a definite rule that determines the color of a given cell from the color of that cell and its immediate left and right neighbors on the step before."
     },
     {
       "id": "tue11-tf-2",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del martes de la semana 11",
+      "statement": "El patrón que genera la regla 90 a partir de una sola celda negra es intrincado y carece de una estructura anidada definida.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 3,
+      "source_quote": "The pattern obtained is intricate, but has a definite nested structure."
     },
     {
       "id": "tue11-tf-3",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del martes de la semana 11",
+      "statement": "En la regla 30, la secuencia de colores situada justo debajo de la celda negra inicial comienza a repetirse antes del primer millón de pasos.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 5,
+      "source_quote": "And in the first million steps in this sequence, for example, it never repeats, and indeed none of the tests I have ever done on it show any meaningful deviation at all from perfect randomness."
     },
     {
       "id": "tue11-tf-4",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del martes de la semana 11",
+      "statement": "En la analogía de Wolfram con una computadora, las reglas del autómata equivalen aproximadamente a las instrucciones de máquina y las condiciones iniciales al programa.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 6,
+      "source_quote": "In a system like a cellular automaton the underlying rules can be thought of as rough analogs of the machine instructions for a computer, while the initial conditions can be thought of as rough analogs of the program."
     },
     {
       "id": "tue11-tf-5",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del martes de la semana 11",
+      "statement": "Según Wolfram, quienes estudiaron el Juego de la Vida a principios de los años setenta solían buscar el comportamiento complejo como su principal objetivo.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 7,
+      "source_quote": "And although complex behavior was seen it was generally treated as a nuisance, to be avoided whenever possible."
     },
     {
       "id": "tue11-mc-1",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del martes de la semana 11",
+      "statement": "¿Qué patrón produce la regla 250 cuando comienza con una sola celda negra?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Un triángulo lleno de negro",
+        "Un fractal de triángulos",
+        "Una textura aleatoria",
+        "Un tablero de ajedrez"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Un tablero de ajedrez",
+      "difficulty_level": 3,
+      "source_quote": "Starting from a single black cell, this rule leads to a checkerboard pattern. In the numbering scheme of Chapter 3, this is cellular automaton rule 250."
     },
     {
       "id": "tue11-mc-2",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del martes de la semana 11",
+      "statement": "¿Qué cambio permitió a Wolfram comenzar en 1981 sus experimentos con autómatas celulares?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "La creciente disponibilidad de grandes cantidades de tiempo de cómputo",
+        "La publicación de una teoría matemática que predecía la complejidad",
+        "El hallazgo de antiguos patrones ornamentales creados con la regla 30",
+        "La divulgación de estudios militares sobre secuencias criptográficas"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "La creciente disponibilidad de grandes cantidades de tiempo de cómputo",
+      "difficulty_level": 4,
+      "source_quote": "By the end of the 1970s, however, the situation had changed, and large amounts of computer time were becoming readily available. And this is what allowed me in 1981 to begin my experiments on cellular automata."
     },
     {
       "id": "tue11-mc-3",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del martes de la semana 11",
+      "statement": "En la regla 30, si una celda y su vecina derecha eran blancas en el paso anterior, ¿qué color toma la celda?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "El color opuesto al que tenía su vecina izquierda",
+        "El mismo color que tenía su vecina izquierda",
+        "Siempre negro, sin importar su vecina izquierda",
+        "Siempre blanco, sin importar su vecina izquierda"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "El mismo color que tenía su vecina izquierda",
+      "difficulty_level": 6,
+      "source_quote": "First, look at each cell and its right-hand neighbor. If both of these were white on the previous step, then take the new color of the cell to be whatever the previous color of its left-hand neighbor was."
     },
     {
       "id": "tue11-mc-4",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del martes de la semana 11",
+      "statement": "En la evolución mostrada de la regla 110, ¿qué ocurre después de unos 2780 pasos?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Todas las estructuras se aniquilan y solo queda el fondo regular",
+        "Aparecen cada vez más estructuras hasta que el patrón es aleatorio",
+        "Sobrevive una estructura y el comportamiento se repite cada 240 pasos",
+        "Las franjas diagonales desaparecen y el patrón se repite cada 7 pasos"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Sobrevive una estructura y el comportamiento se repite cada 240 pasos",
+      "difficulty_level": 8,
+      "source_quote": "the outcome is finally clear after about 2780 steps: one structure survives, and that structure interacts with the periodic stripes coming from the left to produce behavior that repeats every 240 steps."
     },
     {
       "id": "tue11-mc-5",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del martes de la semana 11",
+      "statement": "Según Wolfram, ¿por qué la experiencia en ingeniería no prepara nuestra intuición para sistemas simples con comportamiento complejo?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Porque en ingeniería solo se construyen sistemas cuyas reglas son extremadamente largas",
+        "Porque en ingeniería las condiciones iniciales nunca influyen en el resultado obtenido",
+        "Porque en ingeniería las ecuaciones matemáticas siempre producen patrones aleatorios",
+        "Porque en ingeniería nos limitamos a sistemas que podemos comprender y predecir"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Porque en ingeniería nos limitamos a sistemas que podemos comprender y predecir",
+      "difficulty_level": 7,
+      "source_quote": "Yet to do this reliably, we have to restrict ourselves to systems whose behavior we can readily understand and predict"
     }
   ]
 }

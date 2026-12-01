@@ -381,186 +381,186 @@
       "id": "tue8-mc-3",
       "reading": "tuesday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del martes de la semana 8",
+      "statement": "¿A quién atribuye el capítulo 12 el principio de mínimos cuadrados, usado desde comienzos del siglo XIX en modelos de astronomía?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Legendre",
+        "Akaike",
+        "Rechenberg",
+        "Gauss"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Legendre",
+      "difficulty_level": 3,
+      "source_quote": "This principle of least squares has roots back to the early 1800s in models of astronomy and other physical measurements, having been offered by Legendre."
     },
     {
       "id": "tue8-mc-4",
       "reading": "tuesday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del martes de la semana 8",
+      "statement": "Al modelar la ecuación logística con una red neuronal, ¿por qué se incluyó x[t − 1] como entrada si no aparece en la ecuación?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Para que la red tuviera tantas entradas como nodos de salida",
+        "Para examinar cómo se manejaban datos extraños no correlacionados",
+        "Para evitar que la serie entrara en un régimen caótico",
+        "Para reemplazar el término de sesgo de los nodos ocultos"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Para examinar cómo se manejaban datos extraños no correlacionados",
+      "difficulty_level": 5,
+      "source_quote": "Note that the values of x[t − 1] do not enter into (12.22), but they were provided as extraneous input to examine the manner in which these uncorrelated data would be handled."
     },
     {
       "id": "tue8-mc-5",
       "reading": "tuesday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del martes de la semana 8",
+      "statement": "Si las predicciones demasiado altas se penalizan con error absoluto y las demasiado bajas con error cuadrático, ¿por qué la recta evolucionada queda por encima de casi todos los datos?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Porque la mutación gaussiana solo puede aumentar el valor del intercepto",
+        "Porque el algoritmo se detuvo antes de alcanzar las 50 generaciones previstas",
+        "Porque predecir por encima cuesta menos y el modelo óptimo refleja ese sesgo",
+        "Porque el error cuadrático elimina los datos que están por debajo de la recta"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Porque predecir por encima cuesta menos y el modelo óptimo refleja ese sesgo",
+      "difficulty_level": 7,
+      "source_quote": "Here, it costs less to predict on the high side, and the optimal model reflects this bias, reflecting on the high side for virtually all the data."
     },
     {
       "id": "thu8-tf-1",
       "reading": "thursday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del jueves de la semana 8",
+      "statement": "La evaporación de la feromona evita que las hormigas sigan viajando indefinidamente hacia fuentes de alimento agotadas.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "The pheromone evaporates over time, so once food sources are exhausted, the ants don’t continue to travel to an “empty refrigerator” forever."
     },
     {
       "id": "thu8-tf-2",
       "reading": "thursday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del jueves de la semana 8",
+      "statement": "La optimización por colonia de hormigas surgió después de la optimización por enjambre de partículas y de la evolución diferencial.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 3,
+      "source_quote": "ACO predates PSO and differential evolution [Dorigo, 1992] and is used generally for combinatorial optimization problems."
     },
     {
       "id": "thu8-tf-3",
       "reading": "thursday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del jueves de la semana 8",
+      "statement": "En la evolución diferencial, la nueva versión de un individuo reemplaza siempre a la original, aunque obtenga un peor resultado.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 5,
+      "source_quote": "if the new version of x0 is better than the original, it replaces the original in the next generation; otherwise the original x0 is retained for the next generation."
     },
     {
       "id": "thu8-tf-4",
       "reading": "thursday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del jueves de la semana 8",
+      "statement": "En la optimización por enjambre de partículas, aplicar un factor de constricción a la velocidad total evita tener que fijar un valor de vmax.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 6,
+      "source_quote": "The velocity update equation can be modified by applying a “constriction” factor to the overall velocity, which relieves the need for setting a value of vmax."
     },
     {
       "id": "thu8-tf-5",
       "reading": "thursday-week-8",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del jueves de la semana 8",
+      "statement": "En optimización multicriterio, una solución domina a otra únicamente si la supera de forma estricta en todos los criterios medibles.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 8,
+      "source_quote": "A solution dominates another when it is equally good or better in all measurable criteria, but better in at least one criterion."
     },
     {
       "id": "thu8-mc-1",
       "reading": "thursday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del jueves de la semana 8",
+      "statement": "¿Por qué se llama «interactiva» a la computación evolutiva interactiva?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Porque las soluciones intercambian información mediante feromonas",
+        "Porque varios algoritmos compiten entre sí en tiempo real",
+        "Porque los parámetros se ajustan a través de una página web",
+        "Porque una persona interviene en la función de puntuación"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Porque una persona interviene en la función de puntuación",
+      "difficulty_level": 2,
+      "source_quote": "interactive evolutionary computation, because it involves the interaction of the human operator for the scoring function."
     },
     {
       "id": "thu8-mc-2",
       "reading": "thursday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del jueves de la semana 8",
+      "statement": "En la optimización por enjambre de partículas, ¿de qué depende la nueva velocidad de una partícula?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "De su velocidad actual y de los vectores hacia su mejor posición y la mejor de su vecindario",
+        "De su velocidad inicial y de los vectores hacia la peor posición y el centro del enjambre",
+        "De la diferencia entre otras dos partículas elegidas al azar y de una probabilidad de cruce",
+        "De la cantidad de feromona acumulada y del inverso de la distancia hasta la mejor posición"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "De su velocidad actual y de los vectores hacia su mejor posición y la mejor de su vecindario",
+      "difficulty_level": 4,
+      "source_quote": "Each particle’s new velocity is a function of (i) its current velocity, (ii) the vector that points to the particle’s own best location, and (iii) the vector that points to the best location of the particles in its neighborhood."
     },
     {
       "id": "thu8-mc-3",
       "reading": "thursday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del jueves de la semana 8",
+      "statement": "¿Cuál fue la razón principal por la que el grupo de Berlín realizó sus experimentos evolutivos en hardware real?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Los dispositivos físicos permitían evaluar poblaciones mucho más grandes",
+        "No disponía de computadoras para modelar los sistemas y ejecutar los algoritmos",
+        "Las simulaciones ya habían dado resultados contrarios a los del túnel de viento",
+        "Los números aleatorios de las computadoras no eran confiables para mutar"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "No disponía de computadoras para modelar los sistemas y ejecutar los algoritmos",
+      "difficulty_level": 7,
+      "source_quote": "The experiments in hardware evolution were conducted in real hardware primarily because the researchers conducting the experiments had no electronic computers available to model the dynamics of the systems and execute the algorithms in software."
     },
     {
       "id": "thu8-mc-4",
       "reading": "thursday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del jueves de la semana 8",
+      "statement": "En NSGA-II, ¿para qué se asigna un valor de infinito positivo a los individuos situados en los extremos de cada frente?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Para excluirlos del cálculo de dominancia entre los demás frentes",
+        "Para trasladarlos al último frente y aumentar la diversidad genética",
+        "Para que siempre se propaguen a la siguiente generación",
+        "Para indicar que son dominados por todos los demás individuos"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Para que siempre se propaguen a la siguiente generación",
+      "difficulty_level": 8,
+      "source_quote": "Individuals at the extremes of each front are assigned a value of positive infinity so that they will always be propagated into the next generation."
     },
     {
       "id": "thu8-mc-5",
       "reading": "thursday-week-8",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del jueves de la semana 8",
+      "statement": "En el problema del viajante de 30 ciudades resuelto con 50 hormigas, ¿qué indicó que la búsqueda había convergido en la iteración 800?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Que la feromona de todos los caminos se había evaporado por completo",
+        "Que la mejor ruta encontrada era más corta que el óptimo esperado",
+        "Que cada hormiga había recorrido una ruta distinta de las demás",
+        "Que la longitud promedio de las rutas también se acercaba al valor esperado"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Que la longitud promedio de las rutas también se acercaba al valor esperado",
+      "difficulty_level": 7,
+      "source_quote": "By the 800th iteration, the average tour length across all 50 ants is also close to this score, indicating that the search has converged."
     }
   ]
 }
